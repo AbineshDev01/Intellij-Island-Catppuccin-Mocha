@@ -1,0 +1,13 @@
+<idea-plugin>
+  <idea-version since-build="231" />
+  <version>1.0.0</version>
+  <id>intellij.island.catppuccin.mocha.plugin</id>
+  <name>Catppuccin Mocha Islands</name>
+  <vendor>AbineshDev01</vendor>
+  <description>Catppuccin Mocha theme for the Islands UI: all surfaces #11111B, borders #585b70.</description>
+  <depends>com.intellij.modules.platform</depends>
+  <extensions defaultExtensionNs="com.intellij">
+    <themeProvider id="intellij.island.catppuccin.mocha" path="/themes/mocha-islands.theme.json" targetUi="islands" />
+    <bundledColorScheme id="intellij.island.catppuccin.mocha.scheme" path="/themes/mocha-islands" />
+  </extensions>
+</idea-plugin>
